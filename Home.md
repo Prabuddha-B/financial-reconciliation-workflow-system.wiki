@@ -38,3 +38,15 @@ The live service uses Render Free and a separate synthetic Neon database branch.
 ## Team
 
 Navindu Rajamanthri · Prabuddha Bandara · Sandaru Ruvishan · Nikhila Eranda
+
+
+## Live application screenshots
+
+### Login and interactive demo access
+
+<img width="609" height="707" alt="clipboard" src="https://github.com/user-attachments/assets/ff691307-6d58-49d3-8b67-23c0f4ff3d98" />
+
+
+### Cinematic team presentation
+
+<img width="624" height="725" alt="clipboard" src="https://github.com/user-attachments/assets/22f2c760-c8af-4866-9796-10e23f0823b9" />
