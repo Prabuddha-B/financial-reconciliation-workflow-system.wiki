@@ -10,7 +10,7 @@ FRWSS is an academic reconciliation and workflow platform. It matches financial 
 - [Project README](https://github.com/Prabuddha-B/financial-reconciliation-workflow-system/blob/main/README.md): installation, modules, roles, testing and contributors.
 - [Deployment guide](https://github.com/Prabuddha-B/financial-reconciliation-workflow-system/blob/main/DEPLOYMENT.md): Docker, Render Free and Neon PostgreSQL setup.
 - [Demo access guide](https://github.com/Prabuddha-B/financial-reconciliation-workflow-system/blob/main/DEMO.md): permitted operations and restrictions.
-- [Releases](https://github.com/Prabuddha-B/financial-reconciliation-workflow-system/releases): versioned capstone releases.
+- [v2.0 release](https://github.com/Prabuddha-B/financial-reconciliation-workflow-system/releases/tag/v2.0): final system release.
 
 ## Architecture
 
@@ -23,13 +23,13 @@ The Java 21 Spring Boot application renders Thymeleaf views, applies Spring Secu
 3. Review exact, partial and one-to-many reconciliation results and orphan records.
 4. Explore workflow, audit logs, tax estimates, simulated payments and reports.
 5. From Administration, open User Management and Tax Configurations; guest access is view-only.
-6. Open **Meet the Team** in the footer for the cinematic contributor presentation.
+6. Open **Meet the Team** in the footer for the team presentation.
 
 The four evaluator roles retain their existing permissions. The demo account has a restricted session and cannot administer accounts, approve protected workflows or modify tax settings.
 
 ## Release and maintenance
 
-Target final capstone version: **v1.0.0**. Feature development is frozen following final verification. Critical defects or security corrections may be handled through a reviewed patch release; do not introduce unrelated features. The repository remains available for evaluation and is not archived.
+Final capstone version: **v2.0**. Feature development is frozen following final verification. Critical defects or security corrections may be handled through a reviewed patch release; do not introduce unrelated features. The repository remains available for evaluation and is not archived.
 
 ## Hosting and limitations
 
@@ -38,15 +38,3 @@ The live service uses Render Free and a separate synthetic Neon database branch.
 ## Team
 
 Navindu Rajamanthri · Prabuddha Bandara · Sandaru Ruvishan · Nikhila Eranda
-
-
-## Live application screenshots
-
-### Login and interactive demo access
-
-<img width="609" height="707" alt="clipboard" src="https://github.com/user-attachments/assets/ff691307-6d58-49d3-8b67-23c0f4ff3d98" />
-
-
-### Cinematic team presentation
-
-<img width="624" height="725" alt="clipboard" src="https://github.com/user-attachments/assets/22f2c760-c8af-4866-9796-10e23f0823b9" />
